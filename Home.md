@@ -1,0 +1,3 @@
+**User-ALE** or the User Activity Logging Engine, is a logging mechanism used to quantitatively assess the behavioral and cognitive state of a data analyst while interacting with Big Data Exploitation Systems (BDES).
+
+In order to quantitatively measure the cognitive state of the user and to develop data-driven models of the analysts workflow state, tool developers can log the interactions analysts have with their tools.  
