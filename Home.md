@@ -33,16 +33,16 @@ Log a user action:
 ```javascript
 $('.btn').mouseover(function () {
   var msg = {
-        activity: 'inspect',
-        action: 'mouseover',
-        elementId: this.getAttribute('id'),
-        elementType: 'button',
-        elementGroup: 'button_group',   
-  source: 'user',
-  tags: ['submit', 'query']
+    activity: 'inspect',
+    action: 'mouseover',
+    elementId: this.getAttribute('id'),
+    elementType: 'button',
+    elementGroup: 'button_group',   
+    source: 'user',
+    tags: ['submit', 'query']
   };
   ale.log(msg);
-})            
+})    
 ```
 
 Log a system action (a system action is any action that is a consequence of a user action, and that **changes the pixels on the screen**):
