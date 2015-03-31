@@ -1,6 +1,24 @@
-> [Wiki](Home) ▸ [[Logging Scheme]]
-#Log Anatomy
+> [Wiki](Home) ▸ **Logging Scheme**
 
+In order to properly model the behavior of the user, a user or system action needs to be composed of several fields.
+
+##Example Log Message
+```javascript
+var msg = {
+  activity: 'alter',
+  action: 'slide',
+  element: {
+    id: this.getAttribute('id'),
+    type: 'slider',
+    group: 'query_group',
+    sub: 'handle'
+  },
+  source: 'user',
+  tags: ['query', 'parameter']
+};
+log(msg);
+})
+```
 ##Activity:
 A highlevel description of what is being done
 - add - (e.g. **add** a layer to map, **add** a row to a table)
