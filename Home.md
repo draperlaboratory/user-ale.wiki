@@ -47,7 +47,7 @@ $('.btn').mouseover(function () {
 })            
 ```
 
-Log a system action (a system action is any action that is a consequence of a user action):
+Log a system action (a system action is any action that is a consequence of a user action, and that **changes the pixels on the screen**):
 ```javascript
 $('.slider')
   .on("slidestart", function (event, ui) {
