@@ -11,7 +11,7 @@ var ale = new userale({
     loggingUrl: 'http://192.168.86.100',
     toolName: 'testTool',
     toolVersion: '0.1',
-    componentGroups: [
+    elementGroups: [
       'map_group',
       'input_group',
       'top',
