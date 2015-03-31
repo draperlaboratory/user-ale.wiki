@@ -37,9 +37,9 @@ $('.btn').mouseover(function () {
         action: 'mouseover',
         elementId: this.getAttribute('id'),
         elementType: 'button',
-        elementGroup: 'button_group',		
-	source: 'user',
-	tags: ['submit', 'query']
+        elementGroup: 'button_group',   
+  source: 'user',
+  tags: ['submit', 'query']
   };
   ale.log(msg);
 })            
