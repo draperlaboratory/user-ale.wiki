@@ -9,7 +9,6 @@
 - [frame](http://en.wikipedia.org/wiki/Frame_(GUI))
 - [icon](http://en.wikipedia.org/wiki/Computer_icon)
 - [infobar](http://en.wikipedia.org/wiki/Infobar)
-- [label](http://en.wikipedia.org/wiki/Label_(control))
 - [link](http://en.wikipedia.org/wiki/Hyperlink)
 - [listbox](http://en.wikipedia.org/wiki/List_box)
 - map
