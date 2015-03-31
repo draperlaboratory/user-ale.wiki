@@ -7,13 +7,10 @@ In order to properly model the behavior of the user, a user or system action nee
 var msg = {
   activity: 'alter',
   action: 'slide',
-  element: {
-    id: this.getAttribute('id'),
-    type: 'slider',
-    group: 'query_group',
-    sub: 'handle'
-  },
-  source: 'user',
+  elementId: this.getAttribute('id'),
+  elementType: 'slider',
+  elementGroup: 'query_group',   
+  source: 'handle',
   tags: ['query', 'parameter']
 };
 log(msg);
