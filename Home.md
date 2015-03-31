@@ -33,8 +33,8 @@ Log a user action:
 ```javascript
 $('.btn').mouseover(function () {
   var msg = {
-  	activity: 'inspect',
-	action: 'mouseover',
+        activity: 'inspect',
+        action: 'mouseover',
         elementId: this.getAttribute('id'),
         elementType: 'button',
         elementGroup: 'button_group',		
