@@ -35,11 +35,9 @@ $('.btn').mouseover(function () {
   var msg = {
   	activity: 'inspect',
 	action: 'mouseover',
-	element: {
-		id: this.getAttribute('id'),
-		type: 'button',
-		group: 'button_group'
-	},
+	elementId: this.getAttribute('id'),
+        elementType: 'button',
+        elementGroup: 'button_group',		
 	source: 'user',
 	tags: ['submit', 'query']
   };
@@ -53,13 +51,11 @@ $('.slider')
   .on("slidestart", function (event, ui) {
     var msg = {
       activity: 'alter',
-      action: 'slide',
-      element: {
-        id: this.getAttribute('id'),
-        type: 'slider',
-        group: 'query_group',
-        sub: 'handle'
-      },
+      action: 'slide',     
+      elementId: this.getAttribute('id'),
+      elementType: 'slider',
+      elementGroup: 'query_group',
+      elementSub: 'handle'
       source: 'user',
       tags: ['parameter', 'query']
     };
@@ -67,12 +63,10 @@ $('.slider')
 
 
     var msg = {
-      activity: 'alter',
-      element: {
-        type: 'slider',
-        group: 'query_group',
-        sub: 'label'
-      },
+      activity: 'alter',      
+      elementType: 'slider',
+      elementGroup: 'query_group',
+      elementSub: 'label',
       source: 'system',
       tags: ['query]
     };
