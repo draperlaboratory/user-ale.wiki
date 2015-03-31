@@ -45,4 +45,4 @@ Groupname this element belongs to (element groups shall be enumerated during ins
 A tool is usually split into 3 - 10(ish) groups, each having a common theme; this helps give context to user and system actions.
 
 ###Sub Element (optional)
-A more specific part of the element described earlier.  Examples include Layer of a Map, Handle of a Slider, Edge of a Graph
+A more specific part of the element described earlier.  Examples include Layer of a Map, Handle of a Slider, Edge of a Graph, or Label of a textbox
