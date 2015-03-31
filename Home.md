@@ -59,7 +59,7 @@ $('.slider')
       source: 'user',
       tags: ['parameter', 'query']
     };
-    log(msg);
+    ale.log(msg);
 
 
     var msg = {
@@ -68,9 +68,9 @@ $('.slider')
       elementGroup: 'query_group',
       elementSub: 'label',
       source: 'system',
-      tags: ['query]
+      tags: ['query']
     };
-    log(msg);
+    ale.log(msg);
   })
 ```
 
