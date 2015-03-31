@@ -2,31 +2,29 @@
 
 ##Activity:
 A highlevel description of what is being done
-- ADD
-- REMOVE
-- CREATE
-- DELETE
-- SELECT
-- DESELECT
-- ENTER
-- LEAVE
-- INSPECT
-- ALTER
-- HIDE
-- SHOW
-- OPEN
-- CLOSE
-- PERFORM
+- add - (e.g. **add** a layer to map, **add** a row to a table)
+- remove - (e.g. **remove** a node from a graph)
+- select - (e.g. click a row in a table, click a point on a map)
+- deselect - (e.g. )
+- enter - (e.g. )
+- leave - (e.g. )
+- inspect - (e.g. )
+- alter - (e.g. resize a column in a table)
+- hide - (e.g. minimize a window)
+- show - (e.g. )
+- open - (e.g. )
+- close - (e.g. )
+- perform - (e.g. )
 
 ##Action
-More specific description of what is being done:
-- CLICK
-- DRAG
-- MOUSEOVER
-- MOUSEOUT
-- SLIDE
-- ZOOM
-- PAN
+More specific description of what is being done (partial list):
+- click
+- drag
+- mouseover
+- mouseout
+- slide
+- zoom
+- pan
 
 ##Element
 This contains information about what element is being logged
