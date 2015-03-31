@@ -67,6 +67,7 @@ The DOM ID (or other unique ID)
 - TREEVIEW
 - WINDOW
 - WORKSPACE
+
 ###Element Group
 The parent of this Element
 
