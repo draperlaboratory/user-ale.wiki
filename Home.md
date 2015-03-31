@@ -35,7 +35,7 @@ $('.btn').mouseover(function () {
   var msg = {
   	activity: 'inspect',
 	action: 'mouseover',
-	component: {
+	element: {
 		id: this.getAttribute('id'),
 		type: 'button',
 		group: 'button_group'
@@ -53,28 +53,28 @@ $('.slider')
   .on("slidestart", function (event, ui) {
     var msg = {
       activity: 'alter',
-      action: 'SLIDE',
-      component: {
+      action: 'slide',
+      element: {
         id: this.getAttribute('id'),
         type: 'slider',
-        group: 'query_group'
+        group: 'query_group',
+        sub: 'handle'
       },
       source: 'user',
-      object: 'HANDLE',
-      tags: ['a', 'b']
+      tags: ['parameter', 'query']
     };
     log(msg);
 
 
     var msg = {
       activity: 'alter',
-      component: {
+      element: {
         type: 'slider',
-        group: 'query_group'
+        group: 'query_group',
+        sub: 'label'
       },
       source: 'system',
-      object: 'LABEL',
-      tags: []
+      tags: ['query]
     };
     log(msg);
   })
