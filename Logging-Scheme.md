@@ -1,3 +1,4 @@
+> [Wiki](Home) ▸ [[Logging Scheme]]
 #Log Anatomy
 
 ##Activity:
