@@ -4,7 +4,7 @@ In order to quantitatively measure the cognitive state of the user and to develo
 
 # Getting Started
 ## JavaScript Helper library
-Instantiate **userale**
+Instantiate **userale**, defining all the groups of the application (typical applications have between 3-20)
 
 ```javascript
 var ale = new userale({
