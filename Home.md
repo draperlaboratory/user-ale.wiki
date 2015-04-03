@@ -29,7 +29,7 @@ Register **userale**
 ale.register();
 ```
 
-Log a user action:
+Log a user action, by logging the [activity](https://github.com/draperlaboratory/user-ale/wiki/Logging-Scheme#activity), the [action](Logging-Scheme#action):
 ```javascript
 $('.btn').mouseover(function () {
   var msg = {
