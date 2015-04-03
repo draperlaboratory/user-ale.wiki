@@ -46,7 +46,8 @@ $('.btn').mouseover(function () {
 })    
 ```
 
-Log a system action (a system action is any action that is a consequence of a user action, and that **changes the pixels on the screen**):
+Log a **system** action (a system action is any action that is a consequence of a user action, and that **changes the pixels on the screen**).  In this case the user is interacting with the slider, but this action could have variety of consequences, such as altering a label, zooming in on a map, etc.  As the developer you can choose to log these immediately following the user action, or in different parts of your code, but ensure that source is marked **system**:
+
 ```javascript
 $('.slider')
   .on("slidestart", function (event, ui) {
@@ -75,10 +76,11 @@ $('.slider')
   })
 ```
 
-As you can see, we are first logging the *user action* which corresponds to the user interacting with the slider, but this in turn logs a system action that describes how the label of the slider is changing.
+If for some reason it is impossible to determine whether the source of the action was directly from the user, or from the system, please mark the source as **UNK**.
 
 
 ## ELK Stack Getting Started
+We also provide the logging server as a Vagrant image so that you may play with logging locally.  
 
 ### Install Dependencies
 
