@@ -29,7 +29,8 @@ Register **userale**
 ale.register();
 ```
 
-Log a user action, by logging the [activity](https://github.com/draperlaboratory/user-ale/wiki/Logging-Scheme#activity), the [action](Logging-Scheme#action):
+Log a user action, by logging the [activity](Logging-Scheme#activity), the [action](Logging-Scheme#action), the element ID the user is interacting with, the [element type] (Logging-Scheme#element-type), the element group (a string defined during instantiation), the source of 'user', and list of tags to help define some other meaningful words, such as if this action deals with a 'query' or is altering 'visual' elements:
+
 ```javascript
 $('.btn').mouseover(function () {
   var msg = {
