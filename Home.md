@@ -100,6 +100,6 @@ This will provision the base box which is an Ubuntu 14.04 machine. The Kibana/EL
 
     vagrant up
 
-### Go to Kibana Dashboard at http://192.168.86.100/kibana
+### Go to Kibana Dashboard at http://192.168.1.100/kibana
 
-### Send logs by going here: http://192.168.86.10/test
+### Send logs by going here: http://192.168.1.10/test
