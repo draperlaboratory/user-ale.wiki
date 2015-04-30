@@ -21,10 +21,10 @@ Instantiate **userale**:
 
 ```javascript
 var ale = new userale({
-    loggingUrl: 'http://192.168.86.100',
-    toolName: 'testTool',
-    toolVersion: '0.1',
-    elementGroups: [
+    loggingUrl: 'http://192.168.86.100', //The url of the User-ALE logging server.
+    toolName: 'testTool', //The name of your tool
+    toolVersion: '0.1', //The semantic version of your tool
+    elementGroups: [ //A list of element groups used in your tool (see below)
       'map_group',
       'input_group',
       'top',
@@ -32,19 +32,14 @@ var ale = new userale({
       'button_group',
       'query_group'
     ],
-    workerUrl: 'js/userale-worker.js',
-    debug: true,
-    sendLogs: false
+    workerUrl: 'js/userale-worker.js', //The location of the User-ALE webworker file
+    debug: true, //Whether to log messages to console
+    sendLogs: false //Whether or not to send logs to the server (useful during testing)
 });
 ```
-User-ALE parameters:
-**loggingUrl:** The url of the User-ALE logging server.
-**toolName:** The name of your tool
-**toolName:** The name of your tool
-**toolName:** The name of your tool
 
-
-In order to implement User-ALE into your product, it first needs to know a few things about your tool. Your average tool can naturally be segmented into groups where the elements in each group are all geared towards the same task.  User-ALE needs to know about these groups.
+###Element Groups
+Your average tool can naturally be segmented into groups where the elements in each group are all geared towards the same task.  **User-ALE** needs to know about these groups.
 
 For example, the following figure shows an example tool with 4 main groups:
 * A Query group that allows the user to adjust some query parameters
@@ -53,27 +48,23 @@ For example, the following figure shows an example tool with 4 main groups:
 * A Map group that shows some geospatial data
 ![](https://raw.githubusercontent.com/draperlaboratory/user-ale/gh-pages/img/Letter.png)
 
-## JavaScript Helper library
-Instantiate **userale**, defining all the groups of the application (typical applications have between 3-20)
-
+These element groups could be passed into **User-ALE** like so:
 ```javascript
 var ale = new userale({
-    loggingUrl: 'http://192.168.86.100',
-    toolName: 'testTool',
-    toolVersion: '0.1',
-    elementGroups: [
-      'map_group',
-      'input_group',
+    ...
+    elementGroups: [ //A list of element groups used in your tool (see below)
       'top',
-      'dropdown_group',
-      'button_group',
-      'query_group'
+      'map_group',
+      'query_group',
+      'chart_group',
+      'table_group',
     ],
-    workerUrl: 'js/userale-worker.js',
-    debug: true,
-    sendLogs: false
+    ...
 });
 ```
+
+The group `top` is used to handle all actions on the main window, such as scrolling, etc.
+
 Register **userale**
 ```javascript
 ale.register();
