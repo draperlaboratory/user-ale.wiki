@@ -3,6 +3,55 @@
 In order to quantitatively measure the cognitive state of the user and to develop data-driven models of the analysts workflow state, tool developers can log the interactions analysts have with their tools.  
 
 # Getting Started
+## Installing
+
+Download the latest version of the JS Library and webworker here:
+
+* [JS Library](https://raw.githubusercontent.com/draperlaboratory/user-ale/master/helper-libs/javascript/userale.js)
+* [Webworker](https://raw.githubusercontent.com/draperlaboratory/user-ale/master/helper-libs/javascript/userale-worker.js)
+
+Include User-ALE into your page:
+
+```html
+<script src="js/userale.js" charset="utf-8"></script>
+```
+
+## Using
+Instantiate **userale**:
+
+```javascript
+var ale = new userale({
+    loggingUrl: 'http://192.168.86.100',
+    toolName: 'testTool',
+    toolVersion: '0.1',
+    elementGroups: [
+      'map_group',
+      'input_group',
+      'top',
+      'dropdown_group',
+      'button_group',
+      'query_group'
+    ],
+    workerUrl: 'js/userale-worker.js',
+    debug: true,
+    sendLogs: false
+});
+```
+User-ALE parameters:
+**loggingUrl:** The url of the User-ALE logging server.
+**toolName:** The name of your tool
+**toolName:** The name of your tool
+**toolName:** The name of your tool
+
+In order to implement User-ALE into your product, it first needs to know a few things about your tool. Your average tool can naturally be segmented into groups where the elements in each group are all geared towards the same task.  User-ALE needs to know about these groups.
+
+For example, the following figure shows an example tool with 4 main groups:
+* A Query group that allows the user to adjust some query parameters
+* A Chart group that shows a timeline and donut chart
+* A Table group that has some tabular data
+* A Map group that shows some geospatial data
+![](https://raw.githubusercontent.com/draperlaboratory/user-ale/gh-pages/img/Letter.png)
+
 ## JavaScript Helper library
 Instantiate **userale**, defining all the groups of the application (typical applications have between 3-20)
 
