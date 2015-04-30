@@ -43,6 +43,7 @@ User-ALE parameters:
 **toolName:** The name of your tool
 **toolName:** The name of your tool
 
+
 In order to implement User-ALE into your product, it first needs to know a few things about your tool. Your average tool can naturally be segmented into groups where the elements in each group are all geared towards the same task.  User-ALE needs to know about these groups.
 
 For example, the following figure shows an example tool with 4 main groups:
