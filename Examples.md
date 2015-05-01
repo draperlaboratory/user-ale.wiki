@@ -1,4 +1,4 @@
-# Dropdown Menu
+## Dropdown Menu
 ![](https://raw.githubusercontent.com/draperlaboratory/user-ale/gh-pages/img/examples/dropdown.png)
 
 Here, we can see that the user is clicking _Moscow, Russia_ in a Drop-down List.  We log this by noting the following:
@@ -26,7 +26,7 @@ $('.dropdown-item').click(function () {
 })    
 ```
 
-# Accordian
+## Accordian
 ![](https://raw.githubusercontent.com/draperlaboratory/user-ale/gh-pages/img/examples/accordian.png)
 
 Here, we can see that the user is clicking the Accordian Title to expand that accordian panel.  We log this by noting the following:
@@ -80,4 +80,57 @@ $('.accordian-title').click(function () {
 })    
 ```
 
+## Maps
 
+###Dragging
+![](https://raw.githubusercontent.com/draperlaboratory/user-ale/gh-pages/img/examples/panmap.png)
+
+Here, we can see that the user is panning the map.  We log this by noting the following:
+* the elementType is 'map' (see [here](Elements) for a complete list)
+* in this case, there is no elementSub, and so we don't need to provide that
+* the activity is 'alter' (see [here](Logging-Scheme#activity) for a complete list)
+* the action is 'drag'
+
+We can also put in the meta field where the user dragged to.
+
+```javascript
+$('#map').drag(function () {
+  var msg = {
+    activity: 'alter',
+    action: 'click',
+    elementId: 'map',
+    elementType: 'map',
+    elementGroup: 'map_group',   
+    source: 'user',
+    meta: '42.3601, -71.0589'
+  };
+  ale.log(msg);
+})    
+```
+
+### Hovering
+![](https://raw.githubusercontent.com/draperlaboratory/user-ale/gh-pages/img/examples/hovermap.png)
+
+Here, we can see that the user is hovering over an element on the map to get more information.  We log this by noting the following:
+* the elementType is 'map' (see [here](Elements) for a complete list)
+* the elementSub is 'datanode'
+* the activity is 'inspect' (see [here](Logging-Scheme#activity) for a complete list)
+* the action is 'hover'
+
+We can also put in the meta field information on the element.
+
+```javascript
+$('.data-node').hover(function () {
+  var msg = {
+    activity: 'inspect',
+    action: 'hover',
+    elementId: 'map',
+    elementType: 'map',
+    elementSub: 'datanode',
+    elementGroup: 'map_group',   
+    source: 'user',
+    meta: '42.3601, -71.0589 - 22 hits'
+  };
+  ale.log(msg);
+})    
+```
