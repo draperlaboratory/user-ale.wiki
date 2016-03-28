@@ -5,10 +5,10 @@ In order to quantitatively measure the cognitive state of the user and to develo
 # Getting Started
 ## Installing
 
-Download the latest version of the JS Library and webworker here:
+Download the latest version of the User-ALE Library and webworker here:
 
-* [JS Library](https://raw.githubusercontent.com/draperlaboratory/user-ale/master/helper-libs/javascript/userale.js)
-* [Webworker](https://raw.githubusercontent.com/draperlaboratory/user-ale/master/helper-libs/javascript/userale-worker.js)
+* [User-ALE Library](https://raw.githubusercontent.com/draperlaboratory/user-ale/master/userale.js)
+* [Webworker](https://raw.githubusercontent.com/draperlaboratory/user-ale/master/userale-worker.js)
 
 Include User-ALE into your page:
 
@@ -17,11 +17,11 @@ Include User-ALE into your page:
 ```
 
 ## Using
-Instantiate **userale**:
+Instantiate **User-ALE**:
 
 ```javascript
 var ale = new userale({
-    loggingUrl: 'http://192.168.86.100', //The url of the User-ALE logging server.
+    loggingUrl: 'http://192.16.1.100', //The url of the User-ALE logging server.
     toolName: 'testTool', //The name of your tool
     toolVersion: '0.1', //The semantic version of your tool
     elementGroups: [ //A list of element groups used in your tool (see below)
@@ -120,14 +120,15 @@ $('.slider')
 If for some reason it is impossible to determine whether the source of the action was directly from the user, or from the system, please mark the source as **UNK**.
 
 
-## ELK Stack Getting Started
-We also provide the logging server as a Vagrant image so that you may play with logging locally.  
+## Quick Startup Demo
+We have provided the logging server and an example client as a Vagrant image so that you may play with logging locally. It is located under [demo](https://raw.githubusercontent.com/draperlaboratory/user-ale/master/demo).
 
 ### Install Dependencies
 
 - Install Vagrant
-	(This may require downloading the newest version from their website rather than trusting apt-get)
+	- https://www.vagrantup.com
 - Install VirtualBox
+	- https://www.virtualbox.org/wiki/Downloads
 
 ### If behind a proxy, modify Vagrantfile
 - Modifiy the vagantfile to point to your proxy. 
@@ -135,12 +136,13 @@ We also provide the logging server as a Vagrant image so that you may play with 
 - Example: config.proxy.http="http://1.2.3.4:5678"
 - If your host system is also the proxy (e.g. CNTLM): setting the proxy as http://127.0.0.1:3128 or localhost may confuse the Vagrant VM and prevent net access
 
-### Start Vagrant
+### Startup Vagrant ELK and Developer
 
-This will provision the base box which is an Ubuntu 14.04 machine. The Kibana/ELK server is running on http://192.168.86.100 while the developer box is running on http://192.168.86.10
+This will provision the base box which is an Ubuntu 14.04 machine. The ELK server is running on http://192.16.1.100 while the developer box is running on http://192.16.1.10
 
-    vagrant up
+    vagrant up elk
+    vagrant up developer
 
-### Go to Kibana Dashboard at http://192.168.1.100/kibana
+### Go to Kibana Dashboard here: http://192.16.1.100:5601
 
-### Send logs by going here: http://192.168.1.10/test
+### Send logs by going here: http://192.16.1.10/test
